@@ -1,0 +1,1 @@
+Bienvenue sur notre Wiki, il est vraiment trop bien.
